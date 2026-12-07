@@ -1,0 +1,373 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background-color: #F3EBDD;
+    color: #151713;
+}
+
+.interface{
+    max-width: 1280px;
+    margin: auto;
+}
+
+header .btn-contato button, .hero-site button, .endereco button{
+    font-size: 18px;
+    background-color: transparent;
+    border: 1px solid #C6A64A;
+    color: #C6A64A;
+    cursor: pointer;
+    transition: .5s;
+    
+}
+
+/* Estilo do Header */
+
+header{
+    width: 100%;
+    padding: 40px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+header .interface{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo img{
+    max-width: 90px;
+
+}
+
+header .menu-desktop nav ul{
+    list-style-type: none;
+}
+
+header .menu-desktop nav ul li{
+    display: inline-block;
+    margin: 0 40px;
+}
+
+header .menu-desktop nav ul li a{
+    color: #F3EBDD;
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+}
+
+header .menu-desktop nav ul li a:hover{
+    transform: scale(1.05);
+}
+
+header .btn-contato button{
+    width: 140px;
+    height: 50px;
+}
+
+
+header .btn-contato button:hover, .hero-site button:hover, .endereco button:hover{
+    background-color: #C6A64A;
+    color: #151713;
+}
+
+/* Estilo do Hero */
+
+section.hero-site{
+    height: 100vh;
+    background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.20)), url(../images/back-head.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #F3EBDD;
+}
+
+.hero-site .interface{
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.hero-site .txt-hero h1{
+    font-size: 4em;
+    line-height: 70px;
+    font-weight: 200;
+}
+
+.hero-site .txt-hero h1 span{
+    display: block;
+    font-weight: 800;
+}
+
+.hero-site .txt-hero p{
+    font-size: 20px;
+    font-weight: 300;
+    margin: 20px 0;
+}
+
+.hero-site .txt-hero p span{
+    display: block;
+}
+
+.hero-site button{
+    width: 220px;
+    height: 60px;
+    font-size: 20px;
+}
+
+/* Estilo das Pizzas */
+
+section.vantagens{
+    padding: 80px 0;
+
+}
+
+.vantagens .itens-conteiner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10%;
+    margin-bottom: 60px;
+}
+
+.vantagens .itens-conteiner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.vantagens .itens-conteiner:last-child {
+    margin-bottom: 0;
+}
+
+.vantagens .itens-conteiner .img-itens {
+    flex-shrink: 0;
+    width: 420px;
+    height: 280px;
+}
+
+.vantagens .itens-conteiner .img-itens img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 5px 5px 0 #C6A64A;
+}
+
+.vantagens .itens-conteiner .txt-itens h3{
+    font-size: 3em;
+    line-height: 50px;
+    margin-bottom: 20px;
+}
+
+.itens-conteiner .txt-itens h3 span{
+    font-weight: 200;
+}
+
+/* Estilo  dos botoes de contato */
+
+section.contato{
+    background-color: #12382a;
+    padding: 80px 0;
+    color: #F3EBDD;
+}
+
+.txt-contato, .icons-contato{
+    display: inline-block;
+    width: 50%;
+    margin-right: -4px;
+    vertical-align: middle;
+}
+
+.contato .txt-contato h3{
+
+    font-size: 2.3em;
+    line-height: 50px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.contato .txt-contato h3 span{
+    display: block;
+    font-weight: 700;
+}
+
+.contato .icons-contato a{
+    text-decoration: none;
+}
+
+.contato .icons-contato button{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #F3EBDD;
+
+    width: 60%;
+    height: 60px;
+    margin: 0 auto 20px auto;
+    padding: 0 60px;
+
+    background-color: transparent;
+    border: 2px solid #F3EBDD;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.contato .icons-contato button i{
+    font-size: 22px;
+}
+
+.contato .icons-contato button:hover{
+    background-color: #F3EBDD;
+}
+
+.contato .icons-contato button:hover i, .contato .icons-contato button:hover p{
+    color: #12382a;
+}
+
+/* Estilo da sessão restaurante */
+section.endereco{
+    height: 600px;
+
+    background-image: url(../images/sessão-restaurante.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    position: relative;
+    color: #F3EBDD;
+    text-align: center;
+}
+
+.endereco > .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.747);
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.endereco > .interface{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100%; 
+    z-index: 2;
+    position: relative;
+}
+
+.endereco h3{
+    font-size: 3em;
+    line-height: 50px;
+    font-weight: 200;
+
+}
+
+.endereco h3 span{
+    display: block;
+    font-weight: 600;
+}
+
+.endereco p{
+    margin: 20px 0;
+    font-size: 20px;
+    font-weight: 200;
+}
+
+.endereco button{
+    width: 220px;
+    height: 60px;
+}
+
+/* Estilo da sessão como funciona */
+
+section.como-funciona {
+    padding: 120px 0 80px;
+}
+
+section.como-funciona .interface {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.txt-funciona {
+    width: 35%;
+    position: sticky;
+    top: 140px;
+}
+
+.unidades {
+    width: 65%;
+}
+
+.como-funciona .txt-funciona h3 {
+    font-size: 3.5em;
+    line-height: 1.1;
+    font-weight: 300;
+    color: #1a1a1a;
+}
+
+.como-funciona .txt-funciona h3 span {
+    display: block;
+    font-weight: 700;
+    color: #A8662D;
+}
+
+.unidades .uni-box {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-bottom: 32px;
+    padding: 16px;
+    background-color: #FAF6F0;
+    border: 1px solid rgba(168, 102, 45, 0.35);
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.unidades .uni-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.06);
+}
+
+.unidades .uni-box img {
+    width: 58%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.unidades .uni-box h4 {
+    font-size: 1.5em;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 12px;
+    color: #1a1a1a;
+}
+
+.unidades .uni-box h4 span {
+    display: block;
+    font-weight: 300;
+    color: #A8662D;
+}
+
+.unidades .uni-box p {
+    font-size: 0.95em;
+    line-height: 1.6;
+    color: #555;
+}
