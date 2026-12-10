@@ -80,7 +80,61 @@ header .btn-contato button:hover, .hero-site button:hover, .endereco button:hove
     color: #151713;
 }
 
+/* Estilo do botão do menu mobili*/
+
+/* MENU MOBILE */
+
+/* Botão hambúrguer */
+
+header .btn-menu-mob {
+    display: none;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 8px;
+    width: 40px;
+    height: 40px;
+    padding: 5px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+header .btn-menu-mob span {
+    display: block;
+    height: 2px;
+    background-color: #C6A64A;
+    transition: .3s ease;
+}
+
+header .line-menu-1 {
+    width: 30px;
+}
+
+header .line-menu-2 {
+    width: 20px;
+}
+
+/* Animação para fechar o menu */
+
+header .btn-menu-mob.ativo .line-menu-1 {
+    transform: translateY(5px) rotate(45deg);
+}
+
+header .btn-menu-mob.ativo .line-menu-2 {
+    width: 30px;
+    transform: translateY(-5px) rotate(-45deg);
+}
+
+/* Painel do menu */
+
+header .menu-mobile {
+    display: none;
+}
+
 /* Estilo do menu dinâmico */
+
 
 header.rolar{
     background-color: #12382a   ;
