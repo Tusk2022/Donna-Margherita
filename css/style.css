@@ -33,6 +33,9 @@ header{
     position: fixed;
     top: 0;
     left: 0;
+
+    transition: .5s;
+    z-index: 299792458;
 }
 
 header .interface{
@@ -76,6 +79,16 @@ header .btn-contato button:hover, .hero-site button:hover, .endereco button:hove
     background-color: #C6A64A;
     color: #151713;
 }
+
+/* Estilo do menu dinâmico */
+
+header.rolar{
+    background-color: #12382a   ;
+    padding: 20px 0;
+    box-shadow: 0 0 8px #00000060;
+}
+
+/* Estilo do menu dinâmico */
 
 /* Estilo do Hero */
 
