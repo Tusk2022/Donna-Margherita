@@ -1,0 +1,246 @@
+/* =========================================
+   RESPONSIVIDADE - DONNA MARGHERITA
+   ========================================= */
+
+/* Tablets e celulares */
+@media screen and (max-width: 900px) {
+
+    .interface {
+        padding: 0 25px;
+    }
+
+    /* HEADER */
+    header {
+        padding: 15px 0;
+    }
+
+    header .logo img {
+        max-width: 70px;
+    }
+
+    header .menu-desktop,
+    header .btn-contato {
+        display: none;
+    }
+
+    /* HERO */
+    section.hero-site {
+        height: 85vh;
+        min-height: 550px;
+        background-position: center;
+    }
+
+    .hero-site .txt-hero h1 {
+        font-size: 3em;
+        line-height: 1.15;
+    }
+
+    .hero-site .txt-hero p {
+        font-size: 17px;
+    }
+
+    .hero-site button {
+        width: 200px;
+        height: 55px;
+        font-size: 17px;
+    }
+
+    /* VANTAGENS */
+    section.vantagens {
+        padding: 60px 0;
+    }
+
+    .vantagens .itens-conteiner {
+        flex-direction: column;
+        gap: 25px;
+        margin-bottom: 55px;
+        align-items: stretch;
+    }
+
+    .vantagens .itens-conteiner .img-itens {
+        width: 100%;
+        height: 280px;
+    }
+
+    .vantagens .itens-conteiner .txt-itens h3 {
+        font-size: 2.5em;
+        line-height: 1.15;
+    }
+
+    .vantagens .itens-conteiner .txt-itens p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    /* CONTATO */
+    section.contato {
+        padding: 60px 0;
+    }
+
+    .txt-contato,
+    .icons-contato {
+        display: block;
+        width: 100%;
+        margin: 0;
+    }
+
+    .contato .txt-contato h3 {
+        font-size: 2em;
+        line-height: 1.3;
+        margin-bottom: 15px;
+    }
+
+    .contato .txt-contato p {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .contato .icons-contato button {
+        width: 100%;
+        max-width: 350px;
+        padding: 0 25px;
+        height: 58px;
+    }
+
+    /* ENDEREÇO */
+    section.endereco {
+        height: auto;
+        min-height: 550px;
+        padding: 70px 0;
+        background-attachment: scroll;
+    }
+
+    .endereco h3 {
+        font-size: 2.2em;
+        line-height: 1.2;
+    }
+
+    .endereco p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .endereco button {
+        width: 200px;
+        height: 55px;
+        font-size: 17px;
+    }
+
+    /* UNIDADES */
+    section.como-funciona {
+        padding: 70px 0 50px;
+    }
+
+    section.como-funciona .interface {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .txt-funciona {
+        width: 100%;
+        position: static;
+    }
+
+    .como-funciona .txt-funciona h3 {
+        font-size: 2.8em;
+    }
+
+    .unidades {
+        width: 100%;
+    }
+
+    .unidades .uni-box {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+        padding: 15px;
+        margin-bottom: 25px;
+    }
+
+    .unidades .uni-box img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .unidades .uni-box h4 {
+        font-size: 1.4em;
+    }
+
+    .unidades .uni-box p {
+        font-size: 14px;
+    }
+
+    /* FOOTER */
+    footer {
+        padding: 30px 0;
+    }
+
+    footer .top-footer button {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+        margin: 5px;
+    }
+
+    footer .middle-footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    footer .middle-footer a {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    footer .bottom-footer p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+}
+
+
+/* CELULARES PEQUENOS */
+@media screen and (max-width: 480px) {
+
+    .interface {
+        padding: 0 20px;
+    }
+
+    .hero-site .txt-hero h1 {
+        font-size: 2.4em;
+    }
+
+    .hero-site .txt-hero p {
+        font-size: 15px;
+    }
+
+    .vantagens .itens-conteiner .img-itens {
+        height: 230px;
+    }
+
+    .vantagens .itens-conteiner .txt-itens h3 {
+        font-size: 2.2em;
+    }
+
+    .contato .txt-contato h3 {
+        font-size: 1.8em;
+    }
+
+    .endereco h3 {
+        font-size: 1.9em;
+    }
+
+    .como-funciona .txt-funciona h3 {
+        font-size: 2.4em;
+    }
+
+    .unidades .uni-box img {
+        height: 190px;
+    }
+
+    footer .bottom-footer p {
+        font-size: 11px;
+    }
+}
